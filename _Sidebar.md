@@ -1,1 +1,1 @@
-* [第一頁](Home.md)
+* [第一頁](https://github.com/keng1230/wp106a/wiki)
